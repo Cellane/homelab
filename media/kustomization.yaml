@@ -21,7 +21,7 @@ images:
 - name: linuxserver/prowlarr
   digest: sha256:edc28e85fb12bfa817daffba2eda5f6a9cb98a062572d8cdec6a35688bf697dd
 - name: linuxserver/radarr
-  digest: sha256:e1bf32a08512919db7849a8753028ae1182c00a30d8ec75b02418c4ccfcdcbac
+  digest: sha256:9aa2fb1adb46e386822c0fb745c21510496662b7fc27ced8ac3ab0876a494c85
 - name: linuxserver/sonarr
   digest: sha256:92d65e4a0ee8dbd0c4215d6e8d11b668299b6bfcca6b2679ff7c6960d353c5c8
 - name: haugene/transmission-openvpn
