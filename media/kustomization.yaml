@@ -23,6 +23,6 @@ images:
 - name: linuxserver/radarr
   digest: sha256:9aa2fb1adb46e386822c0fb745c21510496662b7fc27ced8ac3ab0876a494c85
 - name: linuxserver/sonarr
-  digest: sha256:92d65e4a0ee8dbd0c4215d6e8d11b668299b6bfcca6b2679ff7c6960d353c5c8
+  digest: sha256:5c41c0a088b6a4e659430f2eac230e47f6ea8ac58aa19f5eaf58cf4d966ab3b5
 - name: haugene/transmission-openvpn
   newTag: 5.5.2
