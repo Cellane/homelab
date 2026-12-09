@@ -6,6 +6,6 @@ resources:
 - influxdb/
 images:
 - name: influxdb
-  newTag: 2.10.1
+  newTag: 2.10.3
 - name: grafana/grafana
   newTag: 12.4.17
