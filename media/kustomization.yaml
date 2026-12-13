@@ -13,7 +13,7 @@ resources:
 - transmission/
 images:
 - name: linuxserver/bazarr
-  digest: sha256:1e071b52a02a617085e0cf7f9523a25293c9d719345b013f405cda75b97c7644
+  digest: sha256:8f2d1477556ded222df31d86fc6ffb9950b2e546b8b9708797e6c34df7196dfb
 - name: linuxserver/jellyfin
   newTag: 10.11.11
 - name: linuxserver/lidarr
