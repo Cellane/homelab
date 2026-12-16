@@ -17,9 +17,9 @@ images:
 - name: linuxserver/jellyfin
   newTag: 10.11.11
 - name: linuxserver/lidarr
-  digest: sha256:c7eee30235660797ea0fdb61952b8f5fdea864194062bce6a3af8cc37c940359
+  digest: sha256:538e46defc21ebf8cb6a593e8167efc0ca1953c76f418749c4277c4160490333
 - name: linuxserver/prowlarr
-  digest: sha256:a2f1118196ce5655ae7a8f6941ee47aecf7c3aaf4d9b18bad6795fd3555f6198
+  digest: sha256:9608057e786e23973ca70961997ca60ebdd4eb42a4ae3b06a1444c03d41ada34
 - name: linuxserver/radarr
   digest: sha256:b400092dcd72db4de0fdb5945ee3b00066e953f516d3d30d6b2ae33a1d3f1c6d
 - name: linuxserver/sonarr
