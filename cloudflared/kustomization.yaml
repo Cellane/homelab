@@ -12,4 +12,4 @@ configMapGenerator:
   - resources/config.yaml
 images:
 - name: cloudflare/cloudflared
-  newTag: 2028-735442ba3f83-arm64
+  newTag: 2046-95a2e917c062-arm64
